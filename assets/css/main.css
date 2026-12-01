@@ -25,3 +25,29 @@
 
 .site-footer .brand-mark{width:112px;height:112px}
 .social-link-boilerlink img{width:32px;height:auto}
+
+.sponsor-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.sponsor-card > img {
+  width: min(100%, 320px);
+}
+
+.sponsor-details {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.sponsor-details > h3 {
+  margin-top: 0;
+}
+
+.sponsor-details > :last-child {
+  margin-bottom: 0;
+}

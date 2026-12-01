@@ -621,6 +621,7 @@ content:
     type: number
     default: 100
   - name: body
+    label: Sponsorship details
     type: rich-text
   operations:
     rename: false
