@@ -35,6 +35,8 @@
 
 .sponsor-card > img {
   width: min(100%, 320px);
+  height: 100px;
+  object-position: left center;
 }
 
 .sponsor-details {
